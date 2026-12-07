@@ -5,9 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nguyen Bang 👑 - Menu ZingSpeed Mobile</title>
 
-  <!-- Font & Icons -->
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
-  
   <style>
     *, *::before, *::after {
       box-sizing: border-box;
@@ -26,6 +23,14 @@
       position: relative;
       overflow-x: hidden;
       padding-bottom: 40px;
+    }
+
+    .svg-icon {
+      width: 1em;
+      height: 1em;
+      display: inline-block;
+      vertical-align: middle;
+      flex-shrink: 0;
     }
 
     /* Top Bar Header */
@@ -233,8 +238,10 @@
       <span id="clock">00:00:00</span> 🏎️
     </div>
     <!-- Nút quay về trang chủ chính thức -->
-    <a href="https://bokoten09.github.io/trang-chu/" class="back-btn" title="Về trang chủ">
-      <i class="fa-solid fa-house"></i>
+    <a href="https://bokoten09.github.io/trang-chu/" class="back-btn" title="Về trang chủ" aria-label="Về trang chủ">
+      <svg class="svg-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 3.172 3 11.172V20a1 1 0 0 0 1 1h5a1 1 0 0 0 1-1v-5h4v5a1 1 0 0 0 1 1h5a1 1 0 0 0 1-1v-8.828l-9-8Z"/>
+      </svg>
     </a>
   </header>
 
@@ -245,7 +252,13 @@
     </div>
 
     <div class="sub-tag">Nguyen Bang 👑</div>
-    <h1 class="name">Nguyen Bang 👑 <i class="fa-solid fa-circle-check badge-check"></i></h1>
+    <h1 class="name">
+      <span>Nguyen Bang 👑</span>
+      <svg class="svg-icon badge-check" viewBox="0 0 24 24" fill="currentColor" aria-label="Đã xác minh">
+        <circle cx="12" cy="12" r="10"/>
+        <path d="m8.5 12.2 2.3 2.3 4.8-5" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </h1>
     <div class="category-title">🏎️ Menu ZingSpeed Mobile</div>
   </main>
 
@@ -255,14 +268,21 @@
     <div class="action-card">
       <div class="card-info">
         <div class="card-icon icon-download">
-          <i class="fa-solid fa-gauge-high"></i>
+          <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 14l4-4"/>
+            <path d="M3.34 19a10 10 0 1 1 17.32 0"/>
+          </svg>
         </div>
         <div class="card-text">
           <h3>Tải Menu ZingSpeed</h3>
         </div>
       </div>
       <a href="https://note3s.top/notes/0POV35" target="_blank" rel="noopener noreferrer" class="btn-action btn-download">
-        Tải Ngay <i class="fa-solid fa-arrow-down"></i>
+        <span>Tải Ngay</span>
+        <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 5v14"/>
+          <path d="m6 13 6 6 6-6"/>
+        </svg>
       </a>
     </div>
 
@@ -270,14 +290,22 @@
     <div class="action-card">
       <div class="card-info">
         <div class="card-icon icon-key">
-          <i class="fa-solid fa-key"></i>
+          <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="7.5" cy="15.5" r="4.5"/>
+            <path d="m10.8 12.2 9.2-9.2"/>
+            <path d="m17 6 2.5 2.5"/>
+            <path d="m14.5 8.5 2 2"/>
+          </svg>
         </div>
         <div class="card-text">
           <h3>Get Key Menu ZingSpeed</h3>
         </div>
       </div>
       <a href="https://fnote.net/notes/XgQvx9" target="_blank" rel="noopener noreferrer" class="btn-action btn-key">
-        Lấy Key <i class="fa-solid fa-chevron-right"></i>
+        <span>Lấy Key</span>
+        <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m9 6 6 6-6 6"/>
+        </svg>
       </a>
     </div>
   </div>
